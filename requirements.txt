@@ -1,0 +1,29 @@
+# Core dependencies
+flask>=2.3.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Logging (built-in, mas incluído para referência)
+# logging é parte do Python padrão
+
+# Telegram Bot
+# (usa apenas requests, sem biblioteca específica)
+
+# Image processing
+Pillow>=10.0.0
+pilgram>=1.2.0
+
+# AI and automation
+crewai>=0.1.0
+openai>=1.0.0
+
+# Instagram and Imgur (opcional - só necessário para funcionalidade Instagram)
+imgurpython>=1.1.7
+
+# WhatsApp (não usado mais, mas mantido para compatibilidade)
+# evolutionapi>=1.0.0
+
+# Voice transcription (opcional - para comandos via microfone)
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+

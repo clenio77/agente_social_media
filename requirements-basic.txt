@@ -1,0 +1,9 @@
+# Dependências MÍNIMAS para funcionalidades básicas (Agenda e Contatos)
+# Use este arquivo se não quiser instalar todas as dependências do Instagram
+
+flask>=2.3.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Instale com: pip install -r requirements-basic.txt
+
